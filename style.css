@@ -1,0 +1,16 @@
+img {
+    width: 500px;
+}
+p {
+    color: black;
+}
+body {
+    background-image:  url(https://memi.klev.club/uploads/posts/2024-05/memi-klev-club-1s4t-p-memi-belaya-devushka-i-chernie-muzhchini-24.jpg);
+    width: 1000px;
+}
+button {
+    background-color: brown;
+    height: 100px;
+    width: 100px;
+    border-radius: 100px;
+}
